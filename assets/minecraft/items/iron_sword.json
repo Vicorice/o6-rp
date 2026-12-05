@@ -218,6 +218,126 @@
         }
       },
       {
+        "when": "javelin_wood",
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "fallback": {
+            "type": "model",
+            "model": "item/tools/javelin_handheld_wood"
+          },
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "item/tools/javelin_wood"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": "javelin_stone",
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "fallback": {
+            "type": "model",
+            "model": "item/tools/javelin_handheld_stone"
+          },
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "item/tools/javelin_stone"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": "javelin_iron",
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "fallback": {
+            "type": "model",
+            "model": "item/tools/javelin_handheld_iron"
+          },
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "item/tools/javelin_iron"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": "javelin_silver",
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "fallback": {
+            "type": "model",
+            "model": "item/tools/javelin_handheld_silver"
+          },
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "item/tools/javelin_silver"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": "javelin_gold",
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "fallback": {
+            "type": "model",
+            "model": "item/tools/javelin_handheld_gold"
+          },
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "item/tools/javelin_gold"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "when": "javelin_obsidine",
+        "model": {
+          "type": "select",
+          "property": "display_context",
+          "fallback": {
+            "type": "model",
+            "model": "item/tools/javelin_handheld_obsidine"
+          },
+          "cases": [
+            {
+              "when": "gui",
+              "model": {
+                "type": "model",
+                "model": "item/tools/javelin_obsidine"
+              }
+            }
+          ]
+        }
+      },
+      {
         "when": "sword_silver",
         "model": {
           "type": "select",
