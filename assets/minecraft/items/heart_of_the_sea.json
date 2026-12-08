@@ -27,6 +27,27 @@
      "type": "model",
      "model": "item/misc/spiritgear"
     }
+   },
+   {
+    "when": "sparkwyrm_tail",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/tail"
+    }
+   },
+   {
+    "when": "sparkwyrm_body",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/body"
+    }
+   },
+   {
+    "when": "sparkwyrm_head",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/head"
+    }
    }
   ]
  }
