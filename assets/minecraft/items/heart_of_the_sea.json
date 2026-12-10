@@ -48,6 +48,27 @@
      "type": "model",
      "model": "item/misc/centipede/head"
     }
+   },
+   {
+    "when": "sparkwyrm_tail_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/tail_hit"
+    }
+   },
+   {
+    "when": "sparkwyrm_body_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/body_hit"
+    }
+   },
+   {
+    "when": "sparkwyrm_head_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/head_hit"
+    }
    }
   ]
  }
