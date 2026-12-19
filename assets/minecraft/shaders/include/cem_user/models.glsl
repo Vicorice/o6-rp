@@ -6,10 +6,14 @@
 #include <cem_user/models/armor/iron.glsl>
 #include <cem_user/models/armor/obsidine.glsl>
 #include <cem_user/models/armor/stormwood.glsl>
+#include <cem_user/models/armor/pelt_wip.glsl>
+#include <cem_user/models/armor/pelt.glsl>
 #else
 #moj_import <cem_user/models/armor/gold.glsl>
 #moj_import <cem_user/models/armor/silver.glsl>
 #moj_import <cem_user/models/armor/iron.glsl>
 #moj_import <cem_user/models/armor/obsidine.glsl>
 #moj_import <cem_user/models/armor/stormwood.glsl>
+#moj_import <cem_user/models/armor/pelt_wip.glsl>
+#moj_import <cem_user/models/armor/pelt.glsl>
 #endif

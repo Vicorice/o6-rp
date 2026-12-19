@@ -41,6 +41,13 @@
      "type": "model",
      "model": "item/equippables/gold_chestplate"
     }
+   },
+   {
+    "when": "pelt",
+    "model": {
+     "type": "model",
+     "model": "item/equippables/pelt_chestplate"
+    }
    }
   ]
  }

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "files": [
+    "assets/minecraft/shaders/include/cem_user/models/armor/pelt.glsl",
+    "assets/minecraft/shaders/include/cem_user/detection/armor/pelt.glsl",
+    "assets/minecraft/textures/entity/equipment/humanoid/pelt_helmet.png",
+    "assets/minecraft/textures/entity/equipment/humanoid/pelt.png",
+    "assets/minecraft/textures/entity/equipment/humanoid_leggings/pelt_legs.png"
+  ],
+  "equipment": {
+    "assets/minecraft/equipment/pelt.json": [
+      "humanoid",
+      "humanoid_leggings"
+    ],
+    "assets/minecraft/equipment/pelt_helmet.json": [
+      "humanoid"
+    ]
+  }
+}
