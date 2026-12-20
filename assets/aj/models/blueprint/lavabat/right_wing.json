@@ -1,0 +1,49 @@
+{
+	"textures": {
+		"0": "aj:blueprint/lavabat/lavabat",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [8, 8.09205, 5.24551],
+			"to": [8, 11.09205, 11.24551],
+			"rotation": {
+				"x": 47.5,
+				"y": 0,
+				"z": 0,
+				"origin": [8, 8.25, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [4.5, 3.75, 4.5, 4.5],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [3, 3.75, 4.5, 4.5],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [6, 3.75, 6, 4.5],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [4.5, 3.75, 3, 4.5],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [4.5, 3.75, 4.5, 2.25],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [4.5, 2.25, 4.5, 3.75],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

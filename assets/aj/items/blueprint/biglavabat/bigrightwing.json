@@ -1,7 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "aj:blueprint/my_blueprint/head",
+		"model": "aj:blueprint/biglavabat/bigrightwing",
 		"tints": [
 			{"type": "minecraft:dye", "default": [1, 1, 1]}
 		]

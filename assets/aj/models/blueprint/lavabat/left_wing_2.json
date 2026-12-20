@@ -1,6 +1,6 @@
 {
 	"textures": {
-		"0": "aj:blueprint/my_blueprint/lavabat",
+		"0": "aj:blueprint/lavabat/lavabat",
 		"particle": "minecraft:item/pufferfish"
 	},
 	"display": {

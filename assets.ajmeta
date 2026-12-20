@@ -1,24 +1,48 @@
 {
 	"formatVersion": "1.0.0",
 	"rigs": {
-		"aj:my_blueprint": {
+		"aj:biglavabat": {
 			"coreFiles": ["assets/minecraft/atlases/blocks.json", "pack.mcmeta"],
 			"versionedFiles": [
-				"assets/aj/items/blueprint/my_blueprint/body.json",
-				"assets/aj/items/blueprint/my_blueprint/feet.json",
-				"assets/aj/items/blueprint/my_blueprint/head.json",
-				"assets/aj/items/blueprint/my_blueprint/left_wing.json",
-				"assets/aj/items/blueprint/my_blueprint/left_wing_2.json",
-				"assets/aj/items/blueprint/my_blueprint/right_wing.json",
-				"assets/aj/items/blueprint/my_blueprint/right_wing_2.json",
-				"assets/aj/models/blueprint/my_blueprint/body.json",
-				"assets/aj/models/blueprint/my_blueprint/feet.json",
-				"assets/aj/models/blueprint/my_blueprint/head.json",
-				"assets/aj/models/blueprint/my_blueprint/left_wing.json",
-				"assets/aj/models/blueprint/my_blueprint/left_wing_2.json",
-				"assets/aj/models/blueprint/my_blueprint/right_wing.json",
-				"assets/aj/models/blueprint/my_blueprint/right_wing_2.json",
-				"assets/aj/textures/blueprint/my_blueprint/lavabat.png"
+				"assets/aj/items/blueprint/biglavabat/bigchest.json",
+				"assets/aj/items/blueprint/biglavabat/bigfeet.json",
+				"assets/aj/items/blueprint/biglavabat/bighead.json",
+				"assets/aj/items/blueprint/biglavabat/bigleftwing.json",
+				"assets/aj/items/blueprint/biglavabat/bigleftwing2.json",
+				"assets/aj/items/blueprint/biglavabat/bigleftwing3.json",
+				"assets/aj/items/blueprint/biglavabat/bigrightwing.json",
+				"assets/aj/items/blueprint/biglavabat/bigrightwing2.json",
+				"assets/aj/items/blueprint/biglavabat/bigrightwing3.json",
+				"assets/aj/models/blueprint/biglavabat/bigchest.json",
+				"assets/aj/models/blueprint/biglavabat/bigfeet.json",
+				"assets/aj/models/blueprint/biglavabat/bighead.json",
+				"assets/aj/models/blueprint/biglavabat/bigleftwing.json",
+				"assets/aj/models/blueprint/biglavabat/bigleftwing2.json",
+				"assets/aj/models/blueprint/biglavabat/bigleftwing3.json",
+				"assets/aj/models/blueprint/biglavabat/bigrightwing.json",
+				"assets/aj/models/blueprint/biglavabat/bigrightwing2.json",
+				"assets/aj/models/blueprint/biglavabat/bigrightwing3.json",
+				"assets/aj/textures/blueprint/biglavabat/bigbat.png"
+			]
+		},
+		"aj:lavabat": {
+			"coreFiles": ["assets/minecraft/atlases/blocks.json", "pack.mcmeta"],
+			"versionedFiles": [
+				"assets/aj/items/blueprint/lavabat/body.json",
+				"assets/aj/items/blueprint/lavabat/feet.json",
+				"assets/aj/items/blueprint/lavabat/head.json",
+				"assets/aj/items/blueprint/lavabat/left_wing.json",
+				"assets/aj/items/blueprint/lavabat/left_wing_2.json",
+				"assets/aj/items/blueprint/lavabat/right_wing.json",
+				"assets/aj/items/blueprint/lavabat/right_wing_2.json",
+				"assets/aj/models/blueprint/lavabat/body.json",
+				"assets/aj/models/blueprint/lavabat/feet.json",
+				"assets/aj/models/blueprint/lavabat/head.json",
+				"assets/aj/models/blueprint/lavabat/left_wing.json",
+				"assets/aj/models/blueprint/lavabat/left_wing_2.json",
+				"assets/aj/models/blueprint/lavabat/right_wing.json",
+				"assets/aj/models/blueprint/lavabat/right_wing_2.json",
+				"assets/aj/textures/blueprint/lavabat/lavabat.png"
 			]
 		}
 	}
