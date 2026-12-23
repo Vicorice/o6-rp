@@ -36,6 +36,34 @@
     }
    },
    {
+    "when": "mushworm_head_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/head_hit_mushroom"
+    }
+   },
+   {
+    "when": "mushworm_body_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/body_hit_mushroom"
+    }
+   },
+   {
+    "when": "mushworm_head",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/head_mushroom"
+    }
+   },
+   {
+    "when": "mushworm_body",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/body_mushroom"
+    }
+   },
+   {
     "when": "sparkwyrm_body",
     "model": {
      "type": "model",

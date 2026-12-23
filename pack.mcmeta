@@ -1,13 +1,8 @@
 {
 	"pack": {
-		"pack_format": 88,
 		"description": "§e§oorig 6 resource pack",
-		"supported_formats": {
-			"min_inclusive": 15,
-			"max_inclusive": 999
-		},
-		"min_format": 88,
-		"max_format": 88
+		"min_format": 97,
+		"max_format": 97
 	},
 	"overlays": {
 		"entries": [

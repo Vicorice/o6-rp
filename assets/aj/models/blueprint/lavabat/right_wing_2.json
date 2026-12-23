@@ -1,4 +1,5 @@
 {
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
 	"textures": {
 		"0": "aj:blueprint/lavabat/lavabat",
 		"particle": "minecraft:item/pufferfish"
