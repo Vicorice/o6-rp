@@ -1,7 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "aj:blueprint/lavabat/body",
+		"model": "aj:blueprint/biglavabat/biglavabat_chest",
 		"tints": [
 			{"type": "minecraft:dye", "default": [1, 1, 1]}
 		]

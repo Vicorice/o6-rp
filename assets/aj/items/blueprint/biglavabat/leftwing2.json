@@ -1,7 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "aj:blueprint/biglavabat/bigfeet",
+		"model": "aj:blueprint/biglavabat/leftwing2",
 		"tints": [
 			{"type": "minecraft:dye", "default": [1, 1, 1]}
 		]
