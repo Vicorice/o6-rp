@@ -136,10 +136,10 @@
     "block.minecraft.pale_oak_hanging_sign": "Wisteria Hanging Sign",
     "block.minecraft.pale_oak_wall_hanging_sign": "Wisteria Wall Hanging Sign",
     "block.minecraft.pale_hanging_moss": "Wisteria Hanging Moss",
-    "block.minecraft.pale_oak_boat": "Wisteria Boat",
-    "block.minecraft.pale_oak_chest_boat": "Wisteria Boat with Chest",
-    "block.minecraft.crimson_chest_boat": "Stormlit Boat with Chest",
-    "block.minecraft.crimson_boat": "Stormlit Boat",
-    "block.minecraft.warped_boat": "Spiral Boat",
-    "block.minecraft.warped_chest_boat": "Spiral Boat with Chest"
+    "item.minecraft.pale_oak_boat": "Wisteria Boat",
+    "item.minecraft.pale_oak_chest_boat": "Wisteria Boat with Chest",
+    "item.minecraft.crimson_chest_boat": "Stormlit Boat with Chest",
+    "item.minecraft.crimson_boat": "Stormlit Boat",
+    "item.minecraft.warped_boat": "Spiral Boat",
+    "item.minecraft.warped_chest_boat": "Spiral Boat with Chest"
 }
