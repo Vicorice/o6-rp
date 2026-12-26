@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/flowering_grout_1",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/flowering_grout_2",
+        "weight": 1
+      }
+    ]
+  }
+}
