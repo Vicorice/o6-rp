@@ -1,16 +1,16 @@
 {
-	"pack": {
-		"description": "§e§oorig 6 resource pack",
-		"min_format": 88,
-		"max_format": 88
-	},
-	"overlays": {
-		"entries": [
-			{
-				"min_format": 97,
-				"max_format": 2147483647,
-				"directory": "glsl_armor_26_3"
-			}
-		]
-	}
+    "pack": {
+        "description": "§e§oorig 6 resource pack",
+        "min_format": 88,
+        "max_format": 88
+    },
+    "overlays": {
+        "entries": [
+            {
+                "min_format": 97,
+                "max_format": 2147483647,
+                "directory": "glsl_armor_26_3"
+            }
+        ]
+    }
 }

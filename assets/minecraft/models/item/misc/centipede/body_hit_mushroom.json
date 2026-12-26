@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [128, 128],
 	"textures": {
-		"0": "item/MushroomWorm_hit",
-		"particle": "item/MushroomWorm_hit"
+		"0": "item/mushworm_hit",
+		"particle": "item/mushworm_hit"
 	},
 	"elements": [
 		{
