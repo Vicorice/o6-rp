@@ -48,6 +48,13 @@
      "type": "model",
      "model": "item/gems/opal"
     }
+   },
+   {
+    "when": "abilityicon",
+    "model": {
+     "type": "model",
+     "model": "item/abilityicon"
+    }
    }
   ]
  }
