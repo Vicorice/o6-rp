@@ -97,6 +97,48 @@
      "type": "model",
      "model": "item/misc/centipede/head_hit"
     }
+   },
+   {
+    "when": "sandworm_tail",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/sandworm_tail"
+    }
+   },
+   {
+    "when": "sandworm_body",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/sandworm_body"
+    }
+   },
+   {
+    "when": "sandworm_head",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/sandworm_head"
+    }
+   },
+   {
+    "when": "sandworm_tail_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/sandworm_tail_hit"
+    }
+   },
+   {
+    "when": "sandworm_body_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/sandworm_body_hit"
+    }
+   },
+   {
+    "when": "sandworm_head_hit",
+    "model": {
+     "type": "model",
+     "model": "item/misc/centipede/sandworm_head_hit"
+    }
    }
   ]
  }
